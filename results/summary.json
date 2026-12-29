@@ -1,0 +1,40 @@
+{
+  "run_id": "8f6154d685a64b4e82e3242f7dd9b3e9",
+  "model": "PyTorch MLP",
+  "train_events": 10000,
+  "holdout_events": 2000,
+  "rejects": {
+    "duplicate_id": 2,
+    "missing_id": 1,
+    "bad_channel": 1,
+    "bad_visits": 1,
+    "bad_label": 1
+  },
+  "feature_names": [
+    "visits_scaled",
+    "previous_rate",
+    "history_scaled",
+    "email",
+    "webinar",
+    "display"
+  ],
+  "snapshots": [
+    {
+      "table": "work/delta/features",
+      "version": 0
+    },
+    {
+      "table": "work/delta/rejects",
+      "version": 0
+    }
+  ],
+  "metrics": {
+    "roc_auc": 0.7317020152363372,
+    "log_loss": 0.4239866008373213,
+    "baseline_log_loss": 0.47609159168913223,
+    "brier_score": 0.1329718381166458,
+    "top_quintile_lift": 2.26775956284153,
+    "actual_rate": 0.183,
+    "predicted_rate": 0.18559876084327698
+  }
+}
